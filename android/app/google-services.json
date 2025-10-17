@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "383481239102",
+    "firebase_url": "https://proyectocalificacionestv-default-rtdb.firebaseio.com",
+    "project_id": "proyectocalificacionestv",
+    "storage_bucket": "proyectocalificacionestv.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383481239102:android:4d32245f3784afd747e36f",
+        "android_client_info": {
+          "package_name": "com.anonymous.calificacionesTV"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyEAWyxwKqgc_8XCN8krzOlS9JrjcP23Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
